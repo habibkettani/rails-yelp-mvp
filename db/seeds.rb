@@ -7,3 +7,10 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+
+Restaurant.create!(name: "Epicure", category: "french", address: "75008 Paris")
+Restaurant.create!(name: "Jap", category: "japanese", address: "75116 Paris")
+Restaurant.create!(name: "Frites", category: "belgian", address: "75019 Paris")
+Restaurant.create!(name: "Yon", category: "chinese", address: "75002 Paris")
+Restaurant.create!(name: "Roberto", category: "italian", address: "95067 Paris")
+puts "restaurant done"
